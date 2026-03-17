@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Hub | My Projects</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+        :root {
+            --primary-green: #00c853;
+            --dark-bg: #0f0f1b;
+            --card-bg: rgba(255, 255, 255, 0.07);
+        }
+
+        body {
+            margin: 0;
+            background: var(--dark-bg);
+            background: radial-gradient(circle, #1a1a2e 0%, #080810 100%);
+            font-family: 'Orbitron', sans-serif;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        /* Шапка з авторизацією */
+        .header {
+            width: 100%;
+            max-width: 800px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 50px;
+        }
+
+        .google-btn {
+            background: white;
+            color: #444;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 0.8rem;
+            display: flex;
+            align-items: center;
+            font-family: sans-serif;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .google-btn:hover { background: #eee; transform: translateY(-2px); }
+
+        /* Контейнер посилань */
+        .hub-container {
+            width: 100%;
+            max-width: 600px;
+            text-align: center;
+        }
+
+        h1 { font-size: 2rem; color: var(--primary-green); margin-bottom: 30px; }
+
+        .section-title {
+            text-align: left;
+            font-size: 0.9rem;
+            color: #8a8a8a;
+            margin: 20px 0 10px 10px;
+            text-transform: uppercase;
+        }
+
+        .link-card {
+            background: var(--card-bg);
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            text-decoration: none;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: 0.3s;
+        }
+
+        .link-card:hover {
+            background: rgba(0, 200, 83, 0.15);
+            border-color: var(--primary-green);
+            transform: scale(1.02);
+        }
+
+        .link-info { text-align: left; }
+        .link-info span { display: block; font-size: 1.2rem; font-weight: bold; }
+        .link-info small { color: #aaa; }
+
+        .icon { font-size: 1.5rem; color: var(--primary-green); }
+
+        /* Футер */
+        footer { margin-top: auto; padding-top: 40px; color: #444; font-size: 0.7rem; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div style="color: var(--primary-green); font-weight: bold;">DEV_PORTAL</div>
+        <a href="#" class="google-btn" onclick="alert('Система реєстрації в розробці!')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" width="18" style="margin-right: 10px;">
+            Sign in with Google
+        </a>
+    </div>
+
+    <div class="hub-container">
+        <h1>MY ECOSYSTEM</h1>
+
+        <div class="section-title">Соціальні мережі</div>
+        
+        <a href="ТВОЄ_ПОСИЛАННЯ_ТГ" class="link-card">
+            <div class="link-info">
+                <span>TELEGRAM</span>
+                <small>Новини та розробка</small>
+            </div>
+            <div class="icon">✈</div>
+        </a>
+
+        <a href="ТВОЄ_ПОСИЛАННЯ_ЮТУБ" class="link-card">
+            <div class="link-info">
+                <span>YOUTUBE</span>
+                <small>Геймплей та туторіали</small>
+            </div>
+            <div class="icon">▶</div>
+        </a>
+
+        <a href="ТВОЄ_ПОСИЛАННЯ_ДІСКОРД" class="link-card">
+            <div class="link-info">
+                <span>DISCORD</span>
+                <small>Спільнота гравців</small>
+            </div>
+            <div class="icon">💬</div>
+        </a>
+
+        <div class="section-title">Мої проекти</div>
+
+        <a href="https://16012013v.github.io/Tower-Defense-Game/" class="link-card">
+            <div class="link-info">
+                <span>TOWER DEFENSE</span>
+                <small>Professional Edition (Python/Pygame)</small>
+            </div>
+            <div class="icon">🛡</div>
+        </a>
+    </div>
+
+    <footer>© 2026 Developer Hub | Built with Code</footer>
+
+</body>
+</html>
